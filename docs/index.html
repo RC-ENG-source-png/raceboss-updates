@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RACE BOSS · Download</title>
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:800;src:url(fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:900;src:url(fonts/inter-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:italic;font-weight:900;src:url(fonts/inter-latin-900-italic.woff2) format('woff2')}
+*{box-sizing:border-box}
+html,body{margin:0;background:#0A0C0F;color:#E7E9EC;font-family:Inter,system-ui,sans-serif;font-size:15px;line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+.top{display:flex;align-items:center;gap:12px;padding:22px 0}
+.top .sub{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8B93A0;font-weight:700}
+.word{font-weight:900;font-style:italic;text-transform:uppercase;line-height:1;letter-spacing:.01em}
+.word .s{color:#FF3B3B}.word .b{color:#FFC21A}
+.lb{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8B93A0;font-weight:700}
+
+.hero{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:44px 0 56px}
+.hero:before{content:"";position:absolute;right:-120px;top:-80px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(255,194,26,.10),rgba(255,59,59,.05) 45%,transparent 70%);pointer-events:none}
+.hero h1{margin:14px 0 0;font-size:64px}
+.hero .tag{margin-top:10px;font-size:13px;letter-spacing:.32em;text-transform:uppercase;color:#A3AAB5;font-weight:600}
+.hero p{margin:22px 0 0;color:#A3AAB5;max-width:470px}
+.dl{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:12px;height:58px;padding:0 30px;border-radius:12px;border:0;background:#FFC21A;color:#0A0C0F;font-weight:900;font-size:15px;letter-spacing:.08em;text-decoration:none;box-shadow:0 10px 34px rgba(255,194,26,.28);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 40px rgba(255,194,26,.38)}
+.btn svg{flex:none}
+.ver{display:flex;flex-direction:column;gap:2px}
+.ver b{font-size:15px}.ver span{font-size:12.5px;color:#8B93A0}
+
+.shot{position:relative;border-radius:16px;background:#11141A;border:1px solid #232933;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.shot .row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #1E232B;font-size:13px}
+.shot .row:last-child{border-bottom:0}
+.shot .row b{font-variant-numeric:tabular-nums}
+.pill{display:inline-block;padding:3px 9px;border-radius:999px;font-size:10.5px;font-weight:800;letter-spacing:.08em}
+.new{margin-top:16px;padding:14px 16px;border-radius:12px;background:#0C0E12;border:1px solid #252B35}
+.new div{margin-top:6px;font-size:13px;color:#C9CED6;white-space:pre-line}
+
+h2{font-size:22px;margin:0 0 6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.step{position:relative;padding:22px 22px 24px;border-radius:14px;background:#13161C;border:1px solid #232933}
+.step .n{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px;background:#0C0E12;border:2px solid #FFC21A;color:#FFC21A}
+.step h3{margin:14px 0 6px;font-size:16px}
+.step p{margin:0;color:#A3AAB5;font-size:13.5px}
+.tip{margin-top:12px;padding:10px 12px;border-radius:10px;background:rgba(77,163,255,.08);border:1px solid rgba(77,163,255,.3);font-size:12.5px;color:#BFD9FF}
+.code{margin-top:12px;padding:10px 12px;border-radius:10px;background:#0C0E12;border:1px solid #252B35;font-weight:800;letter-spacing:.06em;color:#FFC21A;font-size:14px}
+.mail{margin-top:12px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:10px 12px;border-radius:10px;background:#0C0E12;border:1px solid #3A3220}
+.mail a{font-weight:700;text-decoration:none;color:#FFC21A;overflow-wrap:anywhere}
+.mbtn{flex:none;display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:7px;border:1px solid #2A303A;background:#171B21;color:#E7E9EC;font-size:11px;font-weight:800;letter-spacing:.06em;text-decoration:none}
+
+.req{display:flex;gap:28px;flex-wrap:wrap;margin:34px 0 0;padding:18px 22px;border-radius:14px;background:#0F1217;border:1px solid #1E232B;font-size:13px;color:#A3AAB5}
+.req b{color:#E7E9EC;font-weight:600}
+.foot{display:flex;justify-content:space-between;padding:36px 0 40px;margin-top:40px;border-top:1px solid #1A1E25;font-size:12px;color:#5D6470}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.hero h1{font-size:46px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <svg viewBox="0 0 120 120" width="34" height="34" aria-hidden="true"><path d="M26 32 L52 60 L26 88" fill="none" stroke="#FFC21A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 32 L86 60 L60 88" fill="none" stroke="#FF3B3B" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><div class="word" style="font-size:20px">Race<span class="s">/</span><span class="b">Boss</span></div><div class="sub">RC Engineering</div></div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <span class="lb" style="color:#FFC21A">Download</span>
+      <h1 class="word">Race<span class="s">/</span><span class="b">Boss</span></h1>
+      <div class="tag">Run sheet &amp; session manager</div>
+      <p>Lap times, sectors, tyres, pressures, fuel and setup run by run, with the engineering and driver report in PDF. For the PCs activated by RC Engineering.</p>
+      <div class="dl">
+        <a class="btn" id="dl" href="https://github.com/RC-ENG-source-png/raceboss-updates/releases/latest/download/RaceBoss.exe">
+          <svg width="20" height="20" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          DOWNLOAD</a>
+        <div class="ver"><b id="v">RACE BOSS v1.25</b><span id="vd">Windows 10 / 11 · 41 MB · 20/12/2026</span></div>
+      </div>
+    </div>
+    <div class="shot">
+      <span class="lb">Latest version</span>
+      <div class="row"><span>Program</span><b id="sv">v1.25</b></div>
+      <div class="row"><span>Released</span><b id="sd">20/12/2026</b></div>
+      <div class="row"><span>Updates</span><span class="pill" style="background:rgba(43,255,138,.12);color:#2BFF8A">AUTOMATIC · FREE</span></div>
+      <div class="row"><span>Activation</span><span class="pill" style="background:rgba(255,194,26,.12);color:#FFC21A">365 DAYS PER PC</span></div>
+      <div class="new" id="newbox"><span class="lb">What's new</span><div id="notes">Activation code for each PC
+Automatic updates of the program and of the tracks
+PDF report: wait screen while saving</div></div>
+    </div>
+  </section>
+
+  <h2>Get started in 3 steps</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Download and start</h3>
+      <p>Save <b>RaceBoss.exe</b> in a folder of yours, like Documents or the Desktop, and double-click it.</p>
+      <div class="tip">If Windows shows <b>"Windows protected your PC"</b>, click <b>More info</b> and then <b>Run anyway</b>.</div></div>
+    <div class="step"><div class="n">2</div><h3>Send your PC code</h3>
+      <p>RACE BOSS shows the code of your PC. Press <b>COPY</b> and send it by email:</p>
+      <div class="code">XXXX-XXXX-XXXX-XXXX</div>
+      <div class="mail"><a id="mail" href="mailto:raceboss.support@gmail.com?subject=RACE%20BOSS%20activation&amp;body=Name%20and%20surname%3A%20%0APC%20code%3A%20">raceboss.support@gmail.com</a>
+        <a class="mbtn" id="mail2" href="mailto:raceboss.support@gmail.com?subject=RACE%20BOSS%20activation&amp;body=Name%20and%20surname%3A%20%0APC%20code%3A%20">SEND EMAIL</a></div></div>
+    <div class="step"><div class="n">3</div><h3>Activate</h3>
+      <p>Paste the activation code you receive (it starts with <b>RB.</b>) and press <b>ACTIVATE</b>. RACE BOSS works for 365 days and updates itself at every start.</p>
+      <div class="tip" style="background:rgba(43,255,138,.06);border-color:rgba(43,255,138,.3);color:#BFF5D6">The code must be used within 30 days and works only on that PC.</div></div>
+  </div>
+
+  <div class="req"><span><b>System</b> · Windows 10 or 11</span><span><b>Needs</b> · Microsoft Edge WebView2 (already in Windows 11)</span><span><b>Internet</b> · only for updates</span></div>
+
+  <footer class="foot"><span>© 2026 RC Engineering · All rights reserved</span><span>RACE BOSS is for the users activated by RC Engineering</span></footer>
+</div>
+<script>
+// version, date and notes come from the manifest that PUBLISH writes
+fetch('https://raw.githubusercontent.com/RC-ENG-source-png/raceboss-updates/main/manifest.json?t=' + Date.now())
+  .then((r) => r.json()).then((m) => {
+    const a = m && m.data && m.data.app; if (!a) return;
+    const d = a.date ? `${a.date.slice(8, 10)}/${a.date.slice(5, 7)}/${a.date.slice(0, 4)}` : '';
+    const mb = a.size ? (a.size / 1048576).toFixed(0) + ' MB · ' : '';
+    document.getElementById('v').textContent = 'RACE BOSS v' + a.version;
+    document.getElementById('sv').textContent = 'v' + a.version;
+    document.getElementById('vd').textContent = 'Windows 10 / 11 · ' + mb + d;
+    document.getElementById('sd').textContent = d || '—';
+    if (a.notes) document.getElementById('notes').textContent = a.notes; else document.getElementById('newbox').style.display = 'none';
+  }).catch(() => {});
+</script>
+</body>
+</html>

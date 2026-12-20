@@ -3,12 +3,12 @@
  "version": 1,
  "data": {
   "app": {
-   "version": "1.24",
-   "url": "https://github.com/RC-ENG-source-png/raceboss-updates/releases/download/v1.24/RaceBoss.exe",
-   "sha256": "cf2e4eb4da4ea2dfd840bf5c1bd65c1e6412c145a0647c07782520f934ff98cb",
-   "size": 18640495,
-   "notes": "First release of the software",
-   "date": "2026-12-20T19:14:35"
+   "version": "1.25",
+   "url": "https://github.com/RC-ENG-source-png/raceboss-updates/releases/download/v1.25/RaceBoss.exe",
+   "sha256": "ad471f227cc955bed4d0a858b87e06a724e5c0623e0cdf98d7e933cfe1382e52",
+   "size": 18659749,
+   "notes": "updated activation functions",
+   "date": "2026-12-20T20:11:23"
   },
   "tracks": {
    "db_date": "2026-12-20T19:14:48",
@@ -85,5 +85,5 @@
    "hash": "c0493740f1fc91ac84372214d7424d9e9ed04fd1119d1bc59cd8716084c0f2f5"
   }
  },
- "sig": "754b713c129d7f7dbcb8135c2f98600e0553a842e2aaac3d378684be3fa418efebb414266a1be01a904236994f0ba6db466c3c803c7bdfdbcb43ca49c011960e"
+ "sig": "35b7d106661c68ae5b2dcdb103ed36a2909c66ca40a1fce5329b3a5ba1f8a2dd101282cf530518229eab1f0a3341d9fd314c9a95546f3cd030c4eaa8f1ce0b01"
 }

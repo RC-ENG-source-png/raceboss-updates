@@ -1,0 +1,15 @@
+{
+ "format": "raceboss-manifest",
+ "version": 1,
+ "data": {
+  "app": {
+   "version": "1.24",
+   "url": "https://github.com/RC-ENG-source-png/raceboss-updates/releases/download/v1.24/RaceBoss.exe",
+   "sha256": "cf2e4eb4da4ea2dfd840bf5c1bd65c1e6412c145a0647c07782520f934ff98cb",
+   "size": 18640495,
+   "notes": "First release of the software",
+   "date": "2026-12-20T19:14:35"
+  }
+ },
+ "sig": "e1664180afdd2ab5500f9ef6f77beb84c8eeee684a43ae9667da95bab3eef8a4cad4e3529dfdff7f764b9d0e0596efe8b16abbce3ddb98966faa400202c49202"
+}
